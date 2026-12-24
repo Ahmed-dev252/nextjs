@@ -1,0 +1,3 @@
+"use client";
+import RouteShell from "@/components/RouteShell";
+export default function TeamPage() { return <RouteShell title="Team" subtitle="Bring your team together around shared work."><section className="page-panel team-page"><div className="team-hero"><span className="team-icon">♧</span><div><h2>Team workspace</h2><p>Collaboration tools are ready for your next project.</p></div></div><div className="invite-box"><div><strong>Invite teammates</strong><span className="muted">Share tasks and keep everyone aligned.</span></div><button className="primary" onClick={() => alert("Team invitations will be available soon.")}>Invite member</button></div></section></RouteShell>; }
